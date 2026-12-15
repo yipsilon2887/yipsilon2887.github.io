@@ -53,7 +53,7 @@ for path, page in pages.items():
 data = json.loads((ROOT/'content.json').read_text(encoding='utf-8'))
 resume = json.loads((ROOT/'resume.json').read_text(encoding='utf-8'))
 for language in ('ja', 'zh', 'en'):
-    assert len(resume[language]['entries']) == 4
+    assert len(resume[language]['entries']) == 5
     assert len(resume[language]['skillRows']) == 5
     page_text = (DIST/language/'cv'/'index.html').read_text(encoding='utf-8')
     for excluded in ['B.Econ', 'Bachelor', 'Yitao_Ye_Resume', '\u5b66\u58eb', '\u672c\u79d1', '\u6e0b\u8c37', '\u6da9\u8c37']:

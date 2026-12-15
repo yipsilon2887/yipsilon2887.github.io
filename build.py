@@ -91,7 +91,7 @@ def home(d,key):
       <div class="profile-main"><section class="intro"><p class="affiliation">{e(d['affiliation'])}</p><h1 aria-label="{e(d['name'])}">{display_name(d,key)}</h1><h2>{prose(d['headline'])}</h2><p class="bio">{e(d['bio'])}</p><div class="identity-strip">{identity}</div></section>
       <div class="topic-layout"><nav class="topic-nav" aria-label="{e(d['contentsLabel'])}"><p>{e(d['contentsLabel'])}</p><div role="tablist" aria-label="{e(d['contentsLabel'])}">{tabs}</div></nav><div class="panels">
       <section class="topic-panel" id="research" role="tabpanel" aria-labelledby="tab-research"><span class="eyebrow">{e(d['researchTitle'])} / 01</span>{projects}</section>
-      <section class="topic-panel" id="recognition" role="tabpanel" aria-labelledby="tab-recognition"><span class="eyebrow">{e(d['recognitionTitle'])} / 02</span><h2>{e(d['recognition'])}</h2><p>{e(d['presentation'])}</p></section>
+      <section class="topic-panel" id="recognition" role="tabpanel" aria-labelledby="tab-recognition"><span class="eyebrow">{e(d['recognitionTitle'])} / 02</span><h2>{e(d['recognition'])}</h2><p>{e(d['presentation'])}</p>{listing(d["recognitionList"]) if d.get("recognitionList") else ""}</section>
       <section class="topic-panel" id="experience" role="tabpanel" aria-labelledby="tab-experience"><span class="eyebrow">{e(d['experienceTitle'])} / 03</span><h2>{e(d['experienceTitle'])}</h2>{internships}</section>
       <section class="topic-panel" id="about" role="tabpanel" aria-labelledby="tab-about"><span class="eyebrow">{e(d['aboutTitle'])} / 04</span><h2>{e(d['personalHeading'])}</h2>{listing(d['personalList']+d['communityList'])}</section>
       </div></div></div>
@@ -102,7 +102,7 @@ def cv(d,key):
     r = RESUME[key]
     education = ''.join(f'<article class="resume-entry"><h3>{e(institution)}</h3><p>{e(degree)}</p></article>' for institution,degree in d['education'])
     research = ''.join(f'<article class="resume-entry"><h3>{e(project["title"])}</h3><p class="resume-meta">{e(project["status"])}</p>{listing(project["bullets"])}</article>' for project in r['entries'])
-    internships = ''.join(f'<article class="resume-entry"><div class="resume-row"><h3>{e(job["company"])}</h3><span class="resume-date">{e(job["date"])}</span></div><p>{e(job["role"])}</p></article>' for job in d['jobs'])
+    internships = ''.join(f'<article class="resume-entry"><div class="resume-row"><h3>{e(job["company"])}</h3><span class="resume-date">{e(job["date"])}</span></div><p>{e(job["role"])}</p>{"<p>"+e(job["text"])+"</p>" if job["text"] else ""}</article>' for job in d['jobs'])
     contacts = '<span>Tokyo, Japan</span>'
     for platform, label in [('email','Email'),('github','GitHub'),('linkedin','LinkedIn')]:
         if SOCIAL.get(platform):

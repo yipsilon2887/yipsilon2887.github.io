@@ -15,7 +15,7 @@
     "affiliation": "東京大学 学際情報学専攻 / 澁谷研究室",
     "headline": "行動研究・HCI<br>意思決定・人と情報のインタラクション",
     "portraitAlt": "叶毅陶の写真",
-    "bio": "データサイエンスを基盤に、人の行動と意思決定、コミュニケーションのネットワーク、知覚とインタラクションを研究し、実験システムの開発にも取り組んでいます。現在は東京大学大学院学際情報学府の修士課程で、社会情報学コース・澁谷研究室に所属しています。",
+    "bio": "データサイエンスを基盤に、人の行動と意思決定、コミュニケーションのネットワーク、知覚とインタラクションを研究し、実験システムの開発にも取り組んでいます。現在は東京大学大学院 学際情報学府 学際情報学専攻の修士課程に在籍し、澁谷研究室に所属しています。",
     "researchLink": "研究を見る",
     "cvLink": "経歴・CV",
     "mapNote": "三つの視点から、人と情報の関係を探る",
@@ -27,10 +27,16 @@
     "recognitionTitle": "発表・受賞",
     "recognition": "2026年9月13日 · 社会情報学会 研究発表優秀賞",
     "presentation": "「オンライン購買環境における情報過負荷と購買識別力：注意配分過程に着目した先行研究レビュー」— 口頭発表",
+    "recognitionList": [
+      "優秀学生奨学金（2022〜2025年、毎年）",
+      "「計統88」奨学金（2024年）",
+      "岡谷鋼機杯日本語スピーチコンテスト 上級部門 二等賞（2025年4月）",
+      "粤港澳大湾区金融数学モデリングコンテスト 三等賞（2022年12月）"
+    ],
     "identity": [
       [
         "現在",
-        "東京大学大学院 · 社会情報学コース / 澁谷研究室"
+        "東京大学大学院 · 学際情報学専攻 / 澁谷研究室"
       ],
       [
         "専門",
@@ -53,9 +59,9 @@
       {
         "id": "web-track",
         "category": "BEHAVIORAL DATA · ONLINE DECISIONS",
-        "status": "2025年5月 - 現在 · 実験システム構築・パイロット準備",
+        "status": "2025年5月 - 現在 · データ収集・分析済み・まとめの段階",
         "title": "情報過負荷下のユーザーの意思決定と心理メカニズム",
-        "summary": "情報量と購買リテラシーへの介入が、商品の比較・選択にどう関わるかを、意思決定過程と心理メカニズムに着目して研究しています。模擬ECサイトと質問紙をつないだ実験環境を開発し、パイロット実験を準備中です。",
+        "summary": "情報量と比較チェックリストが、オンラインでの商品の比べ方と選び方にどう影響するかを研究しています。質問紙とつながる実験用の買い物サイトを自分で作り、予備実験のあと、数回に分けてデータを集めました。分析の前に、行動ログを質問紙の回答や購入記録と照らし合わせて確認しました。",
         "tags": [
           "実験設計",
           "行動ログ",
@@ -65,9 +71,9 @@
       {
         "id": "sociophysics",
         "category": "COMPUTATIONAL SOCIAL SCIENCE",
-        "status": "2026年9月 - 現在 · データ・測定検証／モデル探索",
-        "title": "オンライン議論のリズムと展開：返信時間・構造・測定バイアス",
-        "summary": "WikipediaやRedditの対話データを用い、返信タイミング、返信構造、測定バイアスからオンライン議論のリズムと展開を調べています。データと測定方法を検証しながら、時間モデルを探索しています。",
+        "status": "2026年9月 - 現在 · 共同研究を主導 · 測定の検証とアノテーション",
+        "title": "オンライン議論のダイナミクスと測定バイアス",
+        "summary": "すでに観察できるやり取りの文脈が、次の返信先の予測に役立つかを調べる社会物理学の共同研究を主導しています。返信のあとで編集された投稿をデータから洗い出し、予測には当時見えていた情報だけを使うルールを決めました。アノテーションの基準づくりにも取り組んでいます。",
         "tags": [
           "社会物理学",
           "時系列",
@@ -77,9 +83,9 @@
       {
         "id": "human-augmentation",
         "category": "HCI · HUMAN AUGMENTATION",
-        "status": "2026年10月 - 現在 · 授業プロジェクト・構想段階",
-        "title": "触覚と聴覚で捉える、見えない内部状態",
-        "summary": "触れる、たたく、揺らすことで生じる音や振動から、物体の内部状態を知覚する方法を考えています。チームプロジェクトとして、現在は初期段階にあります。",
+        "status": "2026年10月〜11月 · HCI授業のチームプロジェクト · 試作機が完成",
+        "title": "見えない磁場に触れる：磁場触覚提示デバイス",
+        "summary": "電気製品のまわりにある目に見えない磁場を、指先の振動に変えて伝える手袋型のデバイスです。指先のコイルが磁場の変化を拾い、マイコンが起動時に覚えたふだんの強さと比べて、振動モーターで指に伝えます。3人のチームで実際に動く試作機を作り、充電器や電線の近くではっきり反応することを確かめました。私は先行研究の調査と装置のコンセプト設計を担当し、デモの制作と紹介にも加わりました。",
         "tags": [
           "触覚・聴覚",
           "知覚の拡張",
@@ -94,13 +100,13 @@
         "date": "2026.08",
         "company": "Western Digital Technologies Japan",
         "role": "5日間インターンシップ · ソフトウェアコース",
-        "text": ""
+        "text": "社員の指導のもと、Pythonで故障予測に取り組み、仮想環境でHDDの読み書きテストを行いました。ソフトウェアの検証で、実際の動きを期待される結果と照らし合わせる方法を学びました。"
       },
       {
         "date": "2024.10 — 2025.01",
         "company": "中国南方電網",
         "role": "データ分析インターン",
-        "text": ""
+        "text": "14週間のインターンで、Pythonを使って電力負荷と時系列の分析を補助し、アンケートやインタビュー、社内の調査報告づくりにも関わりました。"
       }
     ],
     "aboutTitle": "趣味・関心",
@@ -116,19 +122,19 @@
     "communityHeading": "人とつながり、伝えること。",
     "communityText": "",
     "communityList": [
-      "サークル：東京大学朗読劇研究会 ／ 暨南大学日本語サークル 元副会長",
+      "サークル：東京大学朗読劇研究会 副代表 ／ 暨南大学日本語サークル 元副会長",
       "語学：中国語・広東語（母語）／ 日本語 JLPT N1 ／ 英語 CEFR B2"
     ],
     "socialLink": "日々の記録 · 小紅書",
     "contactTitle": "研究やものづくりの話を。",
     "contactText": "研究交流や、データ分析・ソフトウェア開発に関する機会について、お気軽にご連絡ください。",
-    "updated": "更新：2026年10月",
+    "updated": "更新：2026年12月",
     "cvTitle": "経歴・プロフィール",
     "educationTitle": "学歴",
     "education": [
       [
         "東京大学大学院 学際情報学府",
-        "学際情報学専攻 社会情報学コース · 澁谷研究室 · 修士課程"
+        "学際情報学専攻 · 澁谷研究室 · 修士課程"
       ]
     ],
     "print": "印刷 / PDFとして保存",
@@ -143,7 +149,7 @@
     ],
     "tabNotes": [
       "行動研究・HCI",
-      "社会情報学会",
+      "社会情報学会・奨学金",
       "WDTJ・南方電網",
       "音楽・アニメ・人とのつながり"
     ],
@@ -165,7 +171,7 @@
     "affiliation": "东京大学 学际情报学专攻 / 澁谷研究室",
     "headline": "行为研究・HCI<br>行为决策&人与信息的交互",
     "portraitAlt": "叶毅陶的照片",
-    "bio": "以数据科学为基础，关注人的行为与决策、交流网络及感知交互，并开发用于研究的实验系统。目前在东京大学大学院学际情报学府攻读硕士，所属社会情报学课程澁谷研究室。",
+    "bio": "以数据科学为基础，关注人的行为与决策、交流网络及感知交互，并开发用于研究的实验系统。目前在东京大学大学院学际情报学府学际情报学专攻攻读硕士，所属澁谷研究室。",
     "researchLink": "探索研究",
     "cvLink": "经历与简历",
     "mapNote": "从三个视角，探索人与信息的关系",
@@ -177,7 +183,7 @@
     "identity": [
       [
         "目前",
-        "东京大学大学院 · 社会情报学课程 / 澁谷研究室"
+        "东京大学大学院 · 学际情报学专攻 / 澁谷研究室"
       ],
       [
         "背景",
@@ -199,13 +205,19 @@
     "recognitionTitle": "发表与荣誉",
     "recognition": "2026年9月13日 · 社会情報学会「研究発表優秀賞」",
     "presentation": "「オンライン購買環境における情報過負荷と購買識別力：注意配分過程に着目した先行研究レビュー」— 口头发表。",
+    "recognitionList": [
+      "优秀学生奖学金（2022–2025 年，每年获得）",
+      "计统88奖学金（2024 年）",
+      "冈谷钢机杯日语演讲比赛高级组二等奖（2025 年 4 月）",
+      "粤港澳大湾区金融数学建模竞赛三等奖（2022 年 12 月）"
+    ],
     "projects": [
       {
         "id": "web-track",
         "category": "BEHAVIORAL DATA · ONLINE DECISIONS",
-        "status": "2025年5月 - 至今 · 实验平台开发 · 预实验准备",
+        "status": "2025年5月 - 至今 · 已完成数据收集与分析 · 整理成文阶段",
         "title": "信息过载下的用户决策：行为过程与心理机制",
-        "summary": "研究信息量与购买素养干预如何影响商品比较和选择，关注决策过程及其心理机制。正在开发连接模拟电商与问卷的实验平台，并准备真人预实验。",
+        "summary": "研究信息量和比较清单如何影响人们在网上比较、选择商品。我自己搭建了连接问卷的实验购物网站，预实验之后分几批收集数据；分析前，把行为日志与问卷回答、购买记录逐一核对。",
         "tags": [
           "实验设计",
           "行为日志",
@@ -215,9 +227,9 @@
       {
         "id": "sociophysics",
         "category": "COMPUTATIONAL SOCIAL SCIENCE",
-        "status": "2026年9月 - 至今 · 数据与测量核查 · 模型探索",
-        "title": "网络讨论的互动节奏与演化：回复时间、回复结构及其测量偏差",
-        "summary": "利用 Wikipedia 与 Reddit 对话数据，从回复时间、回复结构与测量偏差切入，研究网络讨论的互动节奏与演化。当前核查数据与测量方法，并探索时间模型。",
+        "status": "2026年9月 - 至今 · 研究负责人 · 测量核查与标注",
+        "title": "在线讨论的互动动态与测量偏差",
+        "summary": "我主导一项社会物理学合作研究，探讨已经能观察到的互动上下文，能否帮助预测下一条回复会回给哪条消息。我检查了回复发出后被编辑过的内容，定下只用当时看得到的信息做预测的规则，并参与制定标注规则。",
         "tags": [
           "社会物理学",
           "时间序列",
@@ -227,9 +239,9 @@
       {
         "id": "human-augmentation",
         "category": "HCI · HUMAN AUGMENTATION",
-        "status": "2026年10月 - 至今 · 课程团队项目 · 构想阶段",
-        "title": "以触觉与听觉感知不可见的内部状态",
-        "summary": "探索通过触摸、轻敲和摇晃产生的声音与振动感知物体内部状态。作为团队项目，目前处于初期阶段。",
+        "status": "2026年10月–11月 · HCI 课程团队项目 · 已完成可运行的原型",
+        "title": "触摸看不见的磁场：磁场触觉呈现装置",
+        "summary": "这是一款手套式装置，把电器周围看不见的磁场变化转换成指尖的振动，扩展人用触觉能感知的范围。指尖的线圈拾取磁场变化，单片机把信号与开机时记录的平时强度比较，再由振动马达传到手指。我们三人团队把它做成了能实际运行的原型，在充电器和电线附近反应明显。我负责调查先行研究和设计装置概念，也参与了 demo 的制作与介绍。",
         "tags": [
           "触觉、听觉、视觉",
           "感知增强",
@@ -244,13 +256,13 @@
         "date": "2026.08",
         "company": "Western Digital Technologies Japan",
         "role": "5日实习 · 软件方向",
-        "text": ""
+        "text": "在工程师指导下用 Python 探索故障预测，并在虚拟机中进行读写测试，学习在软件验证中对照实际行为与预期结果。"
       },
       {
         "date": "2024.10 — 2025.01",
         "company": "中国南方电网",
         "role": "数据分析实习",
-        "text": ""
+        "text": "在 14 周的实习中，用 Python 协助电力负荷与时间序列分析，并参与问卷、访谈和内部研究报告的整理。"
       }
     ],
     "aboutTitle": "兴趣与日常",
@@ -266,19 +278,19 @@
     "communityHeading": "与人交流，把事情讲清楚。",
     "communityText": "",
     "communityList": [
-      "社团：东京大学朗读剧研究会 ／ 暨南大学日语社前副会长",
+      "社团：东京大学朗读剧研究会副代表 ／ 暨南大学日语社前副会长",
       "语言：普通话、粤语（母语）／ 日语 JLPT N1 ／ 英语 CEFR B2"
     ],
     "socialLink": "我的生活记录 · 小红书",
     "contactTitle": "聊聊研究，也聊聊创造。",
     "contactText": "欢迎交流研究，或联系数据分析与软件开发相关的合作及工作机会。",
-    "updated": "更新于2026年10月",
+    "updated": "更新于2026年12月",
     "cvTitle": "经历与个人简介",
     "educationTitle": "教育背景",
     "education": [
       [
         "东京大学大学院 学际情报学府",
-        "学际情报学专攻 社会情报学课程 · 澁谷研究室 · 硕士在读"
+        "学际情报学专攻 · 澁谷研究室 · 硕士在读"
       ]
     ],
     "print": "打印 / 保存为PDF",
@@ -293,7 +305,7 @@
     ],
     "tabNotes": [
       "行为研究・HCI",
-      "社会情報学会",
+      "社会情報学会・奖学金",
       "西部数据・南方电网",
       "音乐・动画・人与人的联系"
     ],
@@ -315,7 +327,7 @@
     "affiliation": "The University of Tokyo · Interdisciplinary Information Studies / Shibuya Lab",
     "headline": "Behavioral Research & HCI<br>Behavioral decisions & human–information interaction",
     "portraitAlt": "Portrait of Yitao Ye",
-    "bio": "Grounded in data science, I study human behavior and decisions, communication networks, and perceptual interaction, while developing experimental systems for research. I am currently a master's student at the University of Tokyo's Graduate School of Interdisciplinary Information Studies, in the Socio-information and Communication Studies Course Shibuya Lab.",
+    "bio": "Grounded in data science, I study human behavior and decisions, communication networks, and perceptual interaction, while developing experimental systems for research. I am currently a master's student in the Department of Interdisciplinary Information Studies at the University of Tokyo (Shibuya Lab).",
     "researchLink": "Explore my research",
     "cvLink": "Profile & CV",
     "mapNote": "Three perspectives on people and information",
@@ -327,7 +339,7 @@
     "identity": [
       [
         "CURRENT",
-        "The University of Tokyo · Socio-information and Communication Studies Course / Shibuya Lab"
+        "The University of Tokyo · Interdisciplinary Information Studies / Shibuya Lab"
       ],
       [
         "BACKGROUND",
@@ -350,9 +362,9 @@
       {
         "id": "web-track",
         "category": "BEHAVIORAL DATA · ONLINE DECISIONS",
-        "status": "May 2025 - Present · Experimental platform · Pilot preparation",
+        "status": "May 2025 - Present · Data collected and analyzed · Write-up stage",
         "title": "User decisions under information overload: processes and psychological mechanisms",
-        "summary": "I study how information load and purchase-literacy interventions shape product comparison and choice, focusing on decision processes and psychological mechanisms. I am developing an experimental platform connecting a simulated shopping site with questionnaires, and preparing a participant pilot.",
+        "summary": "I study how information load and a comparison checklist shape the way people compare and choose products online. I built an experimental shopping site connected to questionnaires, ran it across several waves of data collection after pilot testing, and verified the behavior logs against survey and purchase records before analysis.",
         "tags": [
           "Experiment design",
           "Behavioral logs",
@@ -362,9 +374,9 @@
       {
         "id": "sociophysics",
         "category": "COMPUTATIONAL SOCIAL SCIENCE",
-        "status": "Sep. 2026 - Present · Data and measurement audit · Model exploration",
-        "title": "The Rhythm and Dynamics of Online Discussions: Reply Timing, Reply Structure, and Measurement Bias",
-        "summary": "Using Wikipedia and Reddit conversation data, I study discussion rhythms and evolution through reply timing, reply structure and measurement bias. Current work examines data and measurement choices while exploring temporal models.",
+        "status": "Sep. 2026 - Present · Research lead · Measurement and annotation",
+        "title": "Online Discussion Dynamics & Measurement Bias",
+        "summary": "I lead a collaborative social physics project asking whether interaction context that is already observable helps predict which message someone will reply to next. I audited the data for edits made after replies were posted, set rules so that predictions use only information visible at the time, and helped shape our annotation guidelines.",
         "tags": [
           "Sociophysics",
           "Temporal analysis",
@@ -374,9 +386,9 @@
       {
         "id": "human-augmentation",
         "category": "HCI · HUMAN AUGMENTATION",
-        "status": "Oct. 2026 - Present · Course team project · Concept development",
-        "title": "Sensing hidden internal states through touch and sound",
-        "summary": "I explore how sounds and vibrations from touching, tapping or shaking objects could reveal their internal states. This team project is currently at an early stage.",
+        "status": "Oct.–Nov. 2026 · HCI course team project · Working prototype",
+        "title": "Touching Invisible Magnetic Fields: A Magnetic Haptic Display",
+        "summary": "A wearable glove that turns the invisible magnetic fields around electrical devices into vibrations on the fingertip, extending what people can perceive by touch. A fingertip coil picks up changing fields, a microcontroller compares the signal with a baseline recorded at start-up, and a vibration motor responds on the finger. Our team of three built it into a working prototype that responds clearly near a phone charger and power cables. I researched prior work, designed the device concept, and took part in building and presenting the demo.",
         "tags": [
           "Touch & sound",
           "Human augmentation",
@@ -385,8 +397,14 @@
       }
     ],
     "recognitionTitle": "Presentation & recognition",
-    "recognition": "13 September 2026 · 社会情報学会 Research Presentation Excellence Award",
-    "presentation": "Oral presentation: “Information overload and purchase literacy in online shopping environments: a review of prior research focusing on attention allocation.”",
+    "recognition": "13 September 2026 · Best Presentation Award, SSI Annual Conference",
+    "presentation": "Oral presentation: “Information Overload and Purchasing Discernment in Online Shopping Environments: A Literature Review Focusing on Attention Allocation Processes.”",
+    "recognitionList": [
+      "Outstanding Student Scholarship (every year, 2022–2025)",
+      "Ji-Tong 88 Computing & Statistics Scholarship (2024)",
+      "Second Prize, Senior Division, Okaya Koki Cup Japanese Speech Contest (Apr. 2025)",
+      "Third Prize, Guangdong–Hong Kong–Macao Greater Bay Area Financial Mathematical Modeling Contest (Dec. 2022)"
+    ],
     "experienceTitle": "Internships",
     "experienceIntro": "Thinking through real problems<br>with data and software.",
     "jobs": [
@@ -394,13 +412,13 @@
         "date": "2026.08",
         "company": "Western Digital Technologies Japan",
         "role": "Five-day internship · Software course",
-        "text": ""
+        "text": "Explored fault prediction in Python under engineers' guidance and ran read/write tests in a virtual machine, learning to compare observed behavior with expected results when validating software."
       },
       {
         "date": "2024.10 — 2025.01",
         "company": "China Southern Power Grid",
         "role": "Data Analyst Intern",
-        "text": ""
+        "text": "During a 14-week internship, used Python to support electricity load and time-series analysis, and helped with surveys, interviews and internal research reports."
       }
     ],
     "aboutTitle": "Interests",
@@ -409,26 +427,26 @@
     "personalList": [
       "Music: Showa-era popular songs, J-pop, City pop and anime songs (Anisong)",
       "Artists: Hikaru Utada, Nana Mizuki, LiSA, Yukari Tamura, Yuki Nakashima, Inori Minase, Eir Aoi, May'n, East Of Eden and BanG Dream!",
-      "Other interests: digital gadgets, anime, games, robot, voice actors, information-rich, observing people and society",
+      "Other interests: digital gadgets, anime, games, robotics, voice actors, finding and organizing information, observing people and society",
       "Everyday activities: anime pilgrimages, stamp rallies and anime-related events",
       "Skills: swimming (China's national Level 3 athlete standard) and calligraphy"
     ],
     "communityHeading": "Connecting with people and ideas.",
     "communityText": "",
     "communityList": [
-      "Clubs: UTokyo Reading Drama Club; former vice president of Jinan University Japanese Culture Club",
+      "Clubs: Vice President, UTokyo Dramatic Reading Club; former Vice President, Jinan University Japanese Culture Club",
       "Languages: Mandarin & Cantonese (native) / Japanese JLPT N1 / English CEFR B2"
     ],
     "socialLink": "Life notes · Xiaohongshu",
     "contactTitle": "Let's talk research and making things.",
     "contactText": "I welcome conversations about research, collaboration and opportunities in data analysis and software development.",
-    "updated": "Updated October 2026",
+    "updated": "Updated December 2026",
     "cvTitle": "Profile & CV",
     "educationTitle": "Education",
     "education": [
       [
         "The University of Tokyo · Graduate School of Interdisciplinary Information Studies",
-        "Department of Interdisciplinary Information Studies · Socio-information and Communication Studies Course · Shibuya Lab · Master's student"
+        "Department of Interdisciplinary Information Studies · Shibuya Lab · Master's student"
       ]
     ],
     "print": "Print / Save as PDF",
@@ -443,7 +461,7 @@
     ],
     "tabNotes": [
       "Behavioral Research · HCI",
-      "Research presentation",
+      "Presentation & awards",
       "WDTJ · Southern Power Grid",
       "Music · Anime · Connecting with People"
     ],

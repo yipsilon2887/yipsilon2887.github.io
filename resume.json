@@ -29,16 +29,24 @@
         "title": "信息过载下的在线购买决策",
         "status": "个人研究项目 · 进行中",
         "bullets": [
-          "通过2×2在线购物实验，研究信息过载与决策引导如何影响信息搜索及符合个人目标的商品选择，结合浏览行为、购买选择和问卷作答进行分析。",
-          "开发连接Qualtrics与Supabase的Next.js/TypeScript购物任务，记录浏览路径与交互行为；建立Python数据检查流程，并已开始真人预实验验证。"
+          "设计在线购物实验，组合信息量与比较清单两个条件，研究人们能否选出符合预算和用途的笔记本电脑。",
+          "用 Next.js 和 TypeScript 搭建购物网站，接入 Qualtrics 与 Supabase。预实验后分几批收集数据，把行为日志与问卷、购买记录核对后，结合浏览路径和最终选择进行分析。"
         ]
       },
       {
-        "title": "网络讨论的互动节奏与演化：回复时间、回复结构及其测量偏差",
-        "status": "合作研究 · 进行中",
+        "title": "在线讨论的互动动态与测量偏差",
+        "status": "合作研究 · 研究负责人 · 进行中",
         "bullets": [
-          "分析Wikipedia与Reddit讨论的回复时间及对话结构，考察测量定义和样本选择如何影响对互动规律的判断。",
-          "在4,582组Reddit对话上比较TF-IDF与冻结的DistilBERT分类器，按帖子进行bootstrap重采样，评估时间特征是否提供文本之外的预测信息。"
+          "发起并主导一项社会物理学合作研究，探讨已经能观察到的互动上下文能否帮助预测下一条回复会回给哪条消息；通过 GitHub 协调跨时区团队。",
+          "检查回复发出后被编辑过的内容，定下只用当时看得到的信息做预测的规则；亲自标注消息，复核意见不一致的地方，并提出修改标注手册的方案。"
+        ]
+      },
+      {
+        "title": "触摸看不见的磁场：磁场触觉呈现装置",
+        "status": "HCI 课程团队项目 · 2026年10月–11月",
+        "bullets": [
+          "与两名组员一起做出手套式原型：指尖拾取线圈加两级放大电路、把信号与基准强度比较的单片机（ESP32-S3），以及戴在手指上的线性振动马达。",
+          "我的分工：调查先行研究、设计装置概念（让人一边移动手一边探索周围，回到振动变强的位置再确认），并参与了 demo 的制作与介绍。"
         ]
       },
       {
@@ -59,9 +67,9 @@
       }
     ],
     "awards": [
-      "优秀学生奖学金；计统88奖学金。",
+      "优秀学生奖学金（2022–2025 年，每年获得）；计统88奖学金（2024 年）。",
       "冈谷钢机杯日语演讲比赛高级组二等奖（2025年4月）；粤港澳大湾区金融数学建模竞赛三等奖（2022年12月）。",
-      "国家级大学生创新项目获立项资助（2023、2024年）。"
+      "国家级大学生创新训练项目：两项立项项目的核心成员（2023–2024、2024–2026 年），均已结项。"
     ],
     "skillRows": [
       [
@@ -116,16 +124,24 @@
         "title": "情報過負荷下のオンライン購買意思決定",
         "status": "個人研究プロジェクト · 進行中",
         "bullets": [
-          "2×2のオンライン購買実験を通じて、情報過負荷と意思決定支援が情報探索や目標に沿った商品選択に与える影響を検討。閲覧行動、購買選択、質問紙回答を組み合わせて分析する。",
-          "Qualtrics・Supabaseと連携するNext.js/TypeScriptの購買課題を開発し、閲覧経路と操作を記録。Pythonによるデータ検査フローを構築し、参加者を対象とした予備検証を開始。"
+          "情報量と比較チェックリストを組み合わせたオンライン購買実験を設計し、予算と用途に合ったノートPCを選べるかを調べました。",
+          "Next.js・TypeScriptで買い物サイトを作り、Qualtrics・Supabaseと連携しました。予備実験のあと数回に分けてデータを集め、行動ログを質問紙と購入記録で照合したうえで、閲覧経路と最終的な選択をあわせて分析しました。"
         ]
       },
       {
-        "title": "オンライン議論のリズムと展開：返信時間・返信構造・測定バイアス",
-        "status": "共同研究 · 進行中",
+        "title": "オンライン議論のダイナミクスと測定バイアス",
+        "status": "共同研究（主導） · 進行中",
         "bullets": [
-          "WikipediaとRedditの返信時間・対話構造を分析し、測定の定義やサンプル選択が議論のパターンの解釈に及ぼす影響を検討。",
-          "Redditの対話4,582組でTF-IDFと重みを固定したDistilBERT分類器を比較。投稿単位のブートストラップにより、時間特徴がテキスト以外の予測情報を加えるか評価。"
+          "すでに観察できるやり取りの文脈が、次の返信先の予測に役立つかを調べる社会物理学の共同研究を立ち上げ、主導しています。時差のあるチームをGitHubでまとめています。",
+          "返信後に編集された投稿をデータから洗い出し、当時見えていた情報だけで予測するルールを決めました。メッセージのアノテーションを行い、判断の分かれた例を見直して、基準の改訂を提案しました。"
+        ]
+      },
+      {
+        "title": "見えない磁場に触れる：磁場触覚提示デバイス",
+        "status": "HCI授業のチームプロジェクト · 2026年10月〜11月",
+        "bullets": [
+          "2人のメンバーと手袋型の試作機を作りました。指先のコイルと2段のアンプ、信号をふだんの強さと比べるマイコン（ESP32-S3）、指につけるリニア振動モーターで構成しています。",
+          "私の担当：先行研究の調査、装置のコンセプト設計。手を動かしながら周囲を探り、振動が強くなった場所に戻って確かめる使い方を考えました。デモの制作と紹介にも加わりました。"
         ]
       },
       {
@@ -146,9 +162,9 @@
       }
     ],
     "awards": [
-      "優秀学生奨学金、「計統88」奨学金。",
-      "岡谷鋼機杯日本語スピーチコンテスト上級部門第2位（2025年4月）、粤港澳大湾区金融数学モデリングコンテスト第3位（2022年12月）。",
-      "国家級大学生イノベーションプログラムの研究助成に採択（2023年・2024年）。"
+      "優秀学生奨学金（2022〜2025年、毎年）、「計統88」奨学金（2024年）。",
+      "岡谷鋼機杯日本語スピーチコンテスト上級部門 二等賞（2025年4月）、粤港澳大湾区金融数学モデリングコンテスト 三等賞（2022年12月）。",
+      "国家級大学生イノベーションプログラム：採択された2件のプロジェクトにコアメンバーとして参加し、いずれも修了（2023〜2024年、2024〜2026年）。"
     ],
     "skillRows": [
       [
@@ -203,16 +219,24 @@
         "title": "Online Decisions under Information Overload",
         "status": "Individual research project · Ongoing",
         "bullets": [
-          "Investigating how information overload and decision guidance shape information search and goal-consistent product choice through a 2 x 2 online shopping experiment, combining browsing behavior, purchase choices and questionnaire responses.",
-          "Developed Next.js/TypeScript shopping tasks linked to Qualtrics and Supabase, capturing browsing paths and interactions; built Python data-checking workflows and began human pilot validation."
+          "Designed an online shopping experiment crossing information load with a comparison checklist to study how people choose a laptop that fits a given budget and use.",
+          "Built the shopping site with Next.js and TypeScript, integrated with Qualtrics and Supabase. After pilot testing, ran the study across several waves of data collection, reconciled behavior logs with survey and purchase records, and analyzed browsing paths alongside final choices."
         ]
       },
       {
-        "title": "The Rhythm and Dynamics of Online Discussions: Reply Timing, Reply Structure, and Measurement Bias",
-        "status": "Collaborative research · Ongoing",
+        "title": "Online Discussion Dynamics & Measurement Bias",
+        "status": "Collaborative research · Research lead · Ongoing",
         "bullets": [
-          "Studying Wikipedia and Reddit discussions through reply timing and conversation structure, while auditing how measurement definitions and sample selection affect the patterns inferred.",
-          "Compared TF-IDF and frozen DistilBERT classifiers on 4,582 Reddit conversation pairs, using post-level bootstrap resampling to assess whether timing features add predictive information beyond text."
+          "Initiated and lead a collaborative social physics project on whether observable interaction context helps predict which message someone will reply to next; coordinate a team across time zones through GitHub.",
+          "Audited the data for edits made after replies were posted and set rules so that predictions use only information visible at the time; labeled messages, reviewed disagreements and proposed revisions to the annotation codebook."
+        ]
+      },
+      {
+        "title": "Touching Invisible Magnetic Fields: A Magnetic Haptic Display",
+        "status": "HCI course team project · Oct.–Nov. 2026",
+        "bullets": [
+          "Built a wearable prototype with two teammates: a fingertip pickup coil with a two-stage amplifier, an ESP32-S3 microcontroller that compares the signal with a calibrated baseline, and a linear vibration motor on the finger.",
+          "My role: researched prior work, designed the device concept, in which users explore their surroundings by moving the hand and returning to spots where the vibration grows stronger, and took part in building and presenting the demo."
         ]
       },
       {
@@ -233,9 +257,9 @@
       }
     ],
     "awards": [
-      "Outstanding Student Scholarship; Ji-Tong 88 Computing & Statistics Scholarship.",
+      "Outstanding Student Scholarship (every year, 2022–2025); Ji-Tong 88 Computing & Statistics Scholarship (2024).",
       "Second Prize, Okaya Koki Cup Japanese Speech Contest, Senior Division (Apr. 2025); Third Prize, GBA Financial Mathematical Modeling Contest (Dec. 2022).",
-      "National Undergraduate Innovation Program: funded projects in 2023 and 2024."
+      "National Undergraduate Innovation Program: core team member of two funded projects (2023–2024, 2024–2026), both completed."
     ],
     "skillRows": [
       [
