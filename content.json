@@ -103,6 +103,12 @@
         "text": "社員の指導のもと、Pythonで故障予測に取り組み、仮想環境でHDDの読み書きテストを行いました。ソフトウェアの検証で、実際の動きを期待される結果と照らし合わせる方法を学びました。"
       },
       {
+        "date": "2025.10 — 2026.03",
+        "company": "東京大学大学院 情報学環",
+        "role": "リサーチインターン · 澁谷研究室",
+        "text": "情報が多いとき、買い手は何に注意を向け、どう商品を選ぶのか。ノートPCの比較実験で、閲覧ログを前処理し、注意配分の手がかりとなる行動指標を設計しました。PythonとPlaywright/CDPで商品データの収集を自動化し、LLMを活用して仕様やレビューを整理しました。"
+      },
+      {
         "date": "2024.10 — 2025.01",
         "company": "中国南方電網",
         "role": "データ分析インターン",
@@ -150,7 +156,7 @@
     "tabNotes": [
       "行動研究・HCI",
       "社会情報学会・奨学金",
-      "WDTJ・南方電網",
+      "WDTJ・東大・南方電網",
       "音楽・アニメ・人とのつながり"
     ],
     "contentsLabel": "主な内容 / 01—04"
@@ -259,6 +265,12 @@
         "text": "在工程师指导下用 Python 探索故障预测，并在虚拟机中进行读写测试，学习在软件验证中对照实际行为与预期结果。"
       },
       {
+        "date": "2025.10 — 2026.03",
+        "company": "东京大学信息学环",
+        "role": "研究实习生 · 澁谷研究室",
+        "text": "面对大量商品信息，消费者会把注意力放在哪里，又如何做出选择？在一项笔记本电脑选购实验中，我清洗浏览日志，设计行为指标，用于分析消费者比较商品时的注意力分配。我还用 Python 和 Playwright/CDP 自动采集商品数据，借助大语言模型整理规格与评论。"
+      },
+      {
         "date": "2024.10 — 2025.01",
         "company": "中国南方电网",
         "role": "数据分析实习",
@@ -306,7 +318,7 @@
     "tabNotes": [
       "行为研究・HCI",
       "社会情報学会・奖学金",
-      "西部数据・南方电网",
+      "西部数据・东大・南方电网",
       "音乐・动画・人与人的联系"
     ],
     "contentsLabel": "主要内容 / 01—04"
@@ -415,6 +427,12 @@
         "text": "Explored fault prediction in Python under engineers' guidance and ran read/write tests in a virtual machine, learning to compare observed behavior with expected results when validating software."
       },
       {
+        "date": "2025.10 — 2026.03",
+        "company": "The University of Tokyo",
+        "role": "Research Intern · Interfaculty Initiative in Information Studies · Shibuya Lab",
+        "text": "When shoppers face more information than they can process, what gets their attention? For a laptop shopping experiment, I cleaned browsing logs and developed behavioral indicators to study how shoppers allocate attention while comparing products. I automated product data collection with Python and Playwright/CDP and used LLMs to organize specifications and reviews."
+      },
+      {
         "date": "2024.10 — 2025.01",
         "company": "China Southern Power Grid",
         "role": "Data Analyst Intern",
@@ -462,7 +480,7 @@
     "tabNotes": [
       "Behavioral Research · HCI",
       "Presentation & awards",
-      "WDTJ · Southern Power Grid",
+      "WDTJ · UTokyo · CSG",
       "Music · Anime · Connecting with People"
     ],
     "contentsLabel": "Explore / 01—04"

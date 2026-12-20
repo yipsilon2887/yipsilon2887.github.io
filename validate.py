@@ -59,7 +59,12 @@ for language in ('ja', 'zh', 'en'):
     for excluded in ['B.Econ', 'Bachelor', 'Yitao_Ye_Resume', '\u5b66\u58eb', '\u672c\u79d1', '\u6e0b\u8c37', '\u6da9\u8c37']:
         assert excluded not in page_text, f'Privacy exclusion found: {excluded}'
 assert not list(DIST.rglob('*.pdf')), 'Application PDFs must remain local'
-assert all(len(d['projects']) == 3 and len(d['jobs']) == 2 for d in data.values())
+assert all(len(d['projects']) == 3 and len(d['jobs']) == 3 for d in data.values())
+for language, d in data.items():
+    job = d['jobs'][1]
+    for section in ('', 'cv'):
+        page = (DIST/language/section/'index.html').read_text(encoding='utf-8')
+        assert all(value in page for value in (job['date'], job['company'], job['role']))
 assert all(d['name'].strip() for d in data.values())
 assert data['ja']['name'] == data['zh']['name'] == '\u53f6\u6bc5\u9676'
 assert data['en']['name'] == 'Yitao Ye'
