@@ -26,10 +26,10 @@
     ],
     "entries": [
       {
-        "title": "信息过载下的在线购买决策",
+        "title": "复杂网购环境下的购买决策",
         "status": "个人研究项目 · 进行中",
         "bullets": [
-          "设计在线购物实验，组合信息量与比较清单两个条件，研究人们能否选出符合预算和用途的笔记本电脑。",
+          "设计 2×2 在线购物实验，组合购物环境与任务前的比较清单和理解确认，研究人们能否选出符合预算和用途的笔记本电脑。",
           "用 Next.js 和 TypeScript 搭建购物网站，接入 Qualtrics 与 Supabase。预实验后分几批收集数据，把行为日志与问卷、购买记录核对后，结合浏览路径和最终选择进行分析。"
         ]
       },
@@ -121,11 +121,11 @@
     ],
     "entries": [
       {
-        "title": "情報過負荷下のオンライン購買意思決定",
+        "title": "複雑なオンライン購買環境での意思決定",
         "status": "個人研究プロジェクト · 進行中",
         "bullets": [
-          "情報量と比較チェックリストを組み合わせたオンライン購買実験を設計し、予算と用途に合ったノートPCを選べるかを調べました。",
-          "Next.js・TypeScriptで買い物サイトを作り、Qualtrics・Supabaseと連携しました。予備実験のあと数回に分けてデータを集め、行動ログを質問紙と購入記録で照合したうえで、閲覧経路と最終的な選択をあわせて分析しました。"
+          "購買環境と、事前の比較チェックリスト・理解確認の有無を組み合わせた2×2のオンライン購買実験を設計し、予算と用途に合ったノートPCを選べるかを調べました。",
+          "Next.js・TypeScriptでショッピングサイトを作り、Qualtrics・Supabaseと連携しました。予備実験のあと数回に分けてデータを集め、行動ログを質問紙と購入記録で照合したうえで、閲覧経路と最終的な選択をあわせて分析しました。"
         ]
       },
       {
@@ -216,10 +216,10 @@
     ],
     "entries": [
       {
-        "title": "Online Decisions under Information Overload",
+        "title": "Online Purchase Decisions in Complex Shopping Environments",
         "status": "Individual research project · Ongoing",
         "bullets": [
-          "Designed an online shopping experiment crossing information load with a comparison checklist to study how people choose a laptop that fits a given budget and use.",
+          "Designed a 2 × 2 online shopping experiment crossing shopping environment with a pre-task comparison checklist and comprehension check, to study how well people choose a laptop for a given budget and use.",
           "Built the shopping site with Next.js and TypeScript, integrated with Qualtrics and Supabase. After pilot testing, ran the study across several waves of data collection, reconciled behavior logs with survey and purchase records, and analyzed browsing paths alongside final choices."
         ]
       },

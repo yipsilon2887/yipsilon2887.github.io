@@ -59,9 +59,9 @@
       {
         "id": "web-track",
         "category": "BEHAVIORAL DATA · ONLINE DECISIONS",
-        "status": "2025年5月 - 現在 · データ収集・分析済み・まとめの段階",
-        "title": "情報過負荷下のユーザーの意思決定と心理メカニズム",
-        "summary": "情報量と比較チェックリストが、オンラインでの商品の比べ方と選び方にどう影響するかを研究しています。質問紙とつながる実験用の買い物サイトを自分で作り、予備実験のあと、数回に分けてデータを集めました。分析の前に、行動ログを質問紙の回答や購入記録と照らし合わせて確認しました。",
+        "status": "2025年5月 - 現在 · 主な分析を完了 · 次は個人差の分析",
+        "title": "複雑なオンライン購買環境での意思決定",
+        "summary": "用途や予算に合わないノートPCを選びやすいのは、どのような人か。買い物の前のガイダンスは、その人たちの助けになるか。この研究では、質問紙とつながる実験用のショッピングサイトを自分で作り、数回に分けてデータを集めました。行動ログは、質問紙の回答や購入記録と照らし合わせて確認しています。商品を探して比べるときに注意をどう配るのかも、ログを手がかりに考えています。",
         "tags": [
           "実験設計",
           "行動ログ",
@@ -221,9 +221,9 @@
       {
         "id": "web-track",
         "category": "BEHAVIORAL DATA · ONLINE DECISIONS",
-        "status": "2025年5月 - 至今 · 已完成数据收集与分析 · 整理成文阶段",
-        "title": "信息过载下的用户决策：行为过程与心理机制",
-        "summary": "研究信息量和比较清单如何影响人们在网上比较、选择商品。我自己搭建了连接问卷的实验购物网站，预实验之后分几批收集数据；分析前，把行为日志与问卷回答、购买记录逐一核对。",
+        "status": "2025年5月 - 至今 · 主要分析已完成 · 下一步研究个人差异",
+        "title": "复杂网购环境下的购买决策",
+        "summary": "哪些人更容易选到不符合用途和预算的电脑，购物前的指导能不能帮到他们？我自己搭建了连接问卷的实验购物网站，分几批收集数据，并把行为日志与问卷回答、购买记录逐一核对。我也以浏览日志为线索，了解人们在搜索和比较时怎样分配注意力。",
         "tags": [
           "实验设计",
           "行为日志",
@@ -374,9 +374,9 @@
       {
         "id": "web-track",
         "category": "BEHAVIORAL DATA · ONLINE DECISIONS",
-        "status": "May 2025 - Present · Data collected and analyzed · Write-up stage",
-        "title": "User decisions under information overload: processes and psychological mechanisms",
-        "summary": "I study how information load and a comparison checklist shape the way people compare and choose products online. I built an experimental shopping site connected to questionnaires, ran it across several waves of data collection after pilot testing, and verified the behavior logs against survey and purchase records before analysis.",
+        "status": "May 2025 - Present · Main analysis complete · Studying individual differences next",
+        "title": "Online Purchase Decisions in Complex Shopping Environments",
+        "summary": "Who is more likely to choose a laptop that doesn't fit their needs and budget, and can guidance before shopping help them? I built an experimental shopping site connected to questionnaires, ran it across several waves of data collection, and checked the behavior logs against survey and purchase records. Browsing logs also offer clues to how people divide their attention as they search and compare.",
         "tags": [
           "Experiment design",
           "Behavioral logs",
